@@ -1,31 +1,102 @@
 **Introduction**
 
-This page documents the implementation and verification of this project. This project shows how Python data structures, along with searching and sorting algorithms, can be used to manage contact information.
+This page records the development of my Contacts Management Application for this module. The aim of this project is to show how data structures and algorithms can be used to store, search, update, delete, and organise contact information.
 
-**Project Structure**
+**Project Planning**
 
-This project. contains of two Python files. The contacts_app.py file contains the application allowing with its command-line interface, while the test_contacts.py file holds the automated unit tests.
+My project involves developing a Contacts Management Application in Python. The main features are adding new contacts, searching for existing ones, updating contact information, deleting contacts, and displaying the contacts in alphabetical order.
 
-The application uses object-oriented programming with two classes: Contact and ContactManager. The Contact class stores the information of individual contacts, and the ContactManager class handles the management of contact collection.
+The application stores contact records in a Python dictionary, uses linear search to look up contacts by name, and applies Merge Sort to sort the contacts alphabetically.
 
-**Contact Storage**
+**Project Setup**
 
-The application stores contacts in a Python dictionary named self.contacts, using the normalised email address as the key.
+I set up a GitHub repository named COM5013-Contacts-Management to organise my project files and documentation. 
 
-When adding a contact, the program removes any surrounding spaces from the email address and converts it to lower case. It checks that the email has a basic valid format that prevents duplicate email addresses.
+The project includes two primary Python files: contacts_app.py and test_contacts.py.
 
-It also makes sure that the name and phone number fields are not empty.
+The contacts_app.py file holds the main application, while test_contacts.py contains automated tests to verify its functionality.
 
-Using a dictionary allows average-case O(1) insertion, lookup, and deletion, making it efficient for accessing records by email address.
+I also created a README file, GitHub Issues, and Wiki pages to manage the project documentation.
+
+**Contact Management Implementation**
+
+The application uses a Contact class to represent individual contact records and a ContactManager class to handle the stored data.
+
+The ContactManager maintains a Python dictionary named self.contacts, where email addresses serve as unique keys.
+
+Dictionaries offer average-case O(1) performance for insertion, look up, and deletion operations, making them ideal for efficient access to contact records.
+
+The application supports adding, updating, and deleting contacts.
 
 **Searching Implementation**
 
-The application provides two searching methods. The find_by_email() method uses dictionary lookup to retrieve a contact using its email address. This has average-case O(1) complexity
+The application offers the two ways to search for contacts.
 
-The find_by_name() method searches through stored contacts to see if their names include the given text search. It uses case-intensive matching and allows for partial names.
+The find_by_email() method retrieves a contact by its email address using a dictionary lookup, which typically has an average-case time complexity of O(1).
 
-This method has a time complexity of O(n) since it scans the entire collection of stored contacts.
+The find_by_name() method performs a linear search through the stored contacts to find names that match the search text.
+
+This process has a time complexity of O(n) because it scans the entire collection of stored contacts.
+
+**Sorting Implementation**
+
+The application uses Merge Sort to arrange contacts in alphabetical order. 
+
+Merge Sort is a divide-and-conquer algorithm which splits a collection into smaller parts, sorts each par, and then merges them into a sorted whole.
+
+This algorithm has a time complexity of O(n log n) in the best, average, and worse cases.
+
+The application compares contact names in a case-insensitive way and uses email addresses as a secondary sorting key.
+
 
 **Updating and Deleting Contacts**
+
+The application allows users to update existing contact information.
+
+The update feature can change details such as a contacts name, phone number, and address.
+
+The delete function removes a contact from the dictionary by using their email address.
+
+These operations show how dictionary storage can be used for managing contacts.
+
+**Testing and Debugging**
+
+I have included a Python unit file named test_contacts.py to verify the application's functionality. 
+
+The tests cover contact management, searching, sorting, and boundary conditions.
+
+I can run the automated tests with the following command:
+python3 -m unittest -v
+
+My testing recording will document the results from running the tests, any issues I come across, and any fixes I make.
+
+The final testing evidence will be recorded in the Testing section of my GitHub Wiki
+
+**GitHub Version Control**
+
+I use GitHub to organise my project files and document development progress.
+
+I created GitHub Issues for contact management, searching and sorting, boundary testing, and documentation.
+
+The repository's commit history provides a record of all changes made to the project.
+
+**Limitations and Future Improvements**
+
+One limitation of the application is that contact information is only stored in memory, so all contacts are lost when the program closes.
+
+An improvement would be to add persistent storage, such as using JSON files or an SQLite database.
+
+Another improvement could include adding more input validation and performance testing using larger datasets.
+
+**Conclusion**
+
+The Contacts Management Application shows how dictionaries, linear search, and Merge Sort can be combined in a Python program.
+
+This project offers a chance to understand the connection between data structures, algorithm efficiency, and real-world software development.
+
+Additional testing and evaluation will help find out areas needed for improvement in the application.
+
+
+
 
 
