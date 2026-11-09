@@ -14,63 +14,16 @@ Tests cover dictionary operations like searching, updating, deleting, sorting, a
 
 Here are the results from running the Python files in a different testing environment.
 
-Test Case
 
-Expected Result
-
-Recorded Result
-
-Empty contact collection
-
-Empty sorting result and appropriate response to missing records
-
-Pass
-
-Case-insensitive email search
-
-Correct contact is returned regardless of capitalisation
-
-Pass
-
-Duplicate email address
-
-Duplicate contact is rejected
-
-Pass
-
-Invalid email address
-
-Invalid email is rejected
-
-Pass
-
-Name searching
-
-Matching contact is found using partial-name searching
-
-Pass
-
-Update contact
-
-Contact details are updated correctly
-
-Pass
-
-Delete contact
-
-Contact is removed successfully
-
-Pass
-
-Merge Sort
-
-Contacts are arranged alphabetically
-
-Pass
-
-1,000 contacts
-
-All contacts are retained in the sorted output
-
-Pass
+| Test Case | Expected Result | Recorded Result |
+|---|---|---|
+| Empty contact collection | Empty sorting result and appropriate response to missing records | Pass |
+| Case-insensitive email search | Correct contact is returned regardless of capitalisation | Pass |
+| Duplicate email address | Duplicate contact is rejected | Pass |
+| Invalid email address | Invalid email is rejected | Pass |
+| Name searching | Matching contact is found using partial-name searching | Pass |
+| Update contact | Contact details are updated correctly | Pass |
+| Delete contact | Contact is removed successfully | Pass |
+| Merge Sort | Contacts are arranged alphabetically | Pass |
+| 1,000 contacts | All contacts are retained in the sorted output | Pass |
 
