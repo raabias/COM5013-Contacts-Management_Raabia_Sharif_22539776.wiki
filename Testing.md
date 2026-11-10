@@ -27,3 +27,99 @@ Here are the results from running the Python files in a different testing enviro
 | Merge Sort | Contacts are arranged alphabetically | Pass |
 | 1,000 contacts | All contacts are retained in the sorted output | Pass |
 
+
+**Testing Contact Management**
+
+Contact management testing checks if you can add, update, and delete records properly.
+
+The app keeps contact details in a Python dictionary, using email addresses as unique keys. This makes it easy to find and manage each record.
+
+Automated tests showed that you can update contact details and that once you delete a contact, you can't find it by searching for its email address.
+
+A test for duplicate emails also showed the app won't accept an email address that's already in the dictionary.
+
+**Testing Searching Algorithms**
+
+You can search in the application by email address or name.
+
+When you search by email, the system uses a dictionary lookup. This usually gives O(1) average-case time complexity. In testing, the app found contacts by email even when the capitalisation was different.
+
+Searching by name works differently. The app goes through each stored contact one by one, using linear search. It matches names in a case-sensitive way and allows partial matches.
+
+The name search test worked as expected. The contact matching the search term was found.
+
+Linear search takes O(n) time because it has to look at every contact in the list.
+
+**Testing Merge Sort**
+
+The application sorts contacts alphabetically using Merge Sort.
+
+Merge sort works by breaking a list into smaller parts, sorting those parts, then merging them back together.
+
+Sorting tests showed that the contacts appeared in the correct alphabetical order. 
+
+Merge Sort's time complexity is O(n log n) for best, average and worst cases.
+
+The functional test checks if the output is correctly sorted, but doesn't measure how long the algorithm takes to run.
+
+**Boundary Testing**
+
+Boundary testing checks how the application deals with unusual situations and different sizes of data.
+
+The automated tests covered an empty contact list, repeated email addresses, invalid email addresses, and a set with 1,000 contacts.
+
+These tests all passed, according to the record results.
+
+When tested with 1,000 contacts, the application returned the right number of records after sorting.
+
+However, this doesn't show how it would perform with much bigger data sets or guarantee that it handles every possible input correctly.
+
+**Automated Test Execution**
+
+The automated tests can be executed in the VS Code terminal using:
+
+python3 -m unittest -v
+
+The -v option shows the individual test names and their results.
+
+The earlier verification of the supplied files produced the following summary:
+
+Tests executed: 9
+
+Tests passed: 9
+
+Tests failed: 0
+
+Errors: 0
+
+Overall recorded result: All nine automated tests passed.
+
+These results came from a different environment, so they need to be checked against the final version of the project before submission.
+
+**Testing Evidence**
+
+Evidence of testing should include screenshots that show the application running and the automated test results.
+
+A screenshot of the VS Code terminal can show that the tests ran without errors. Other screenshots can capture the actions such as creating a contact, searching, updating, deleting, and sorting contacts alphabetically.
+
+Screenshots should be taken from actual runs from the final application with captions explaining what each screenshot shows.
+
+**Limitations of Testing**
+
+The automated tests that were run all passed, but they don't check every possible case.
+
+It would help to test what happens with missing data, unexpected characters, collections with just one contact and other invalid inputs.
+
+Running performance tests on datasets of 100, 1,000, and 10,000 contacts could show how long searches and sorts really take.
+
+This data would let us compare real performance with what Big O complexity predicts.
+
+**Conclusion**
+
+Testing is a an important way to correct and evaluate the reliability of the Contacts Management Application.
+
+The testing approach covers dictionary operations, searching, sorting, input validation and selected boundary conditions.
+
+This allows automated testing to be used to test specific methods. Manual testing can also be used and screenshots taken to show that the application works correctly.
+
+The results from testing will show if the features have been used correctly and if there are any areas for improvement.
