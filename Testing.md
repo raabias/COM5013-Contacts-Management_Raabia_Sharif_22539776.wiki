@@ -106,6 +106,43 @@ Automated tests were run using Python's unit tests framework. The command python
 
 The screenshots back up the applications behaviour and show the results from testing.
 
+Adding a Contact
+
+<img width="787" height="370" alt="image" src="https://github.com/user-attachments/assets/58abeb8a-f7b7-40e3-87db-0250828f2de2" />
+
+
+
+Searching by Email
+
+<img width="533" height="242" alt="image" src="https://github.com/user-attachments/assets/0738b5b9-e48a-48ae-9304-caf3fe8bdb6e" />
+
+
+Searching by Name
+
+<img width="544" height="246" alt="image" src="https://github.com/user-attachments/assets/7e67f8a6-276e-4f13-b135-f59799199bd5" />
+
+
+Updating a Contact
+
+<img width="545" height="243" alt="image" src="https://github.com/user-attachments/assets/6b2117a2-d05c-40dc-973d-e690054b194d" />
+
+
+Deleting a Contact
+
+<img width="545" height="222" alt="image" src="https://github.com/user-attachments/assets/b6e1de30-8f35-477c-9df3-437ac02838d8" />
+
+
+Alphabetic Sorting
+
+<img width="544" height="229" alt="image" src="https://github.com/user-attachments/assets/62eaf005-3cbe-4f77-88b8-0e0897abf412" />
+
+
+Automated Testing
+
+<img width="545" height="324" alt="image" src="https://github.com/user-attachments/assets/5469c240-5b96-4f85-9dc2-2aacc54cb497" />
+
+
+
 **Limitations of Testing**
 
 The automated tests that were run all passed, but they don't check every possible case.
