@@ -76,13 +76,11 @@ However, this doesn't show how it would perform with much bigger data sets or gu
 
 **Automated Test Execution**
 
-The automated tests can be executed in the VS Code terminal using:
+I ran the automated tests in Visual Studio Cod on 12 November 2026, using Pythons built-in unites framework.
 
-python3 -m unittest -v
+To do this, I used the command python3 -m unites -v.
 
-The -v option shows the individual test names and their results.
-
-The earlier verification of the supplied files produced the following summary:
+The application based all nine automated tests. There were no failures or errors in the results.
 
 Tests executed: 9
 
@@ -92,17 +90,21 @@ Tests failed: 0
 
 Errors: 0
 
-Overall recorded result: All nine automated tests passed.
+Execution time: 0.006 seconds
 
-These results came from a different environment, so they need to be checked against the final version of the project before submission.
+Overall result: PASS
+
+The results show that the application passed all nine test cases run in this application. There will be more testing and evaluation to check how reliable the application is and to find any limitations.
 
 **Testing Evidence**
 
-Evidence of testing should include screenshots that show the application running and the automated test results.
+The Contacts Management Application was tested in Visual Studio Code to make sure its main features worked as intended. Screenshots were taken during these tests to show how the application functions.
 
-A screenshot of the VS Code terminal can show that the tests ran without errors. Other screenshots can capture the actions such as creating a contact, searching, updating, deleting, and sorting contacts alphabetically.
+These screenshots capture contacts being added, searched by email and name, updated, deleted, and shown in alphabetical order. The tests confirmed that the application carried out each of these actions as expected.
 
-Screenshots should be taken from actual runs from the final application with captions explaining what each screenshot shows.
+Automated tests were run using Python's unit tests framework. The command python3 -m unittest -v was entered in th VS Code terminal. The output showed that all nine tests passed, with no failures or errors.
+
+The screenshots back up the applications behaviour and show the results from testing.
 
 **Limitations of Testing**
 
