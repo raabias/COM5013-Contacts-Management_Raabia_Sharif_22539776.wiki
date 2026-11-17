@@ -82,9 +82,9 @@ To do this, I used the command python3 -m unites -v.
 
 The application based all nine automated tests. There were no failures or errors in the results.
 
-Tests executed: 9
+Tests executed: 10
 
-Tests passed: 9
+Tests passed: 10
 
 Tests failed: 0
 
@@ -94,7 +94,7 @@ Execution time: 0.006 seconds
 
 Overall result: PASS
 
-The results show that the application passed all nine test cases run in this application. There will be more testing and evaluation to check how reliable the application is and to find any limitations.
+The results show that the application passed all ten test cases run in this application. There will be more testing and evaluation to check how reliable the application is and to find any limitations.
 
 **Testing Evidence**
 
