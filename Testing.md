@@ -139,7 +139,8 @@ Alphabetic Sorting
 
 Automated Testing
 
-<img width="545" height="324" alt="image" src="https://github.com/user-attachments/assets/5469c240-5b96-4f85-9dc2-2aacc54cb497" />
+<img width="1321" height="566" alt="image" src="https://github.com/user-attachments/assets/b4ac2798-7a77-4f4b-90a0-6f85e9ad3d31" />
+
 
 
 
