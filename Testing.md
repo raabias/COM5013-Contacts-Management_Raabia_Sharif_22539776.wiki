@@ -27,6 +27,7 @@ Here are the results from running the Python files in a different testing enviro
 | Merge Sort | Contacts are arranged alphabetically | Pass |
 | 1,000 contacts | All contacts are retained in the sorted output | Pass |
 
+Another automated test was added to see how the application deals with searches where the name field is left empty. This test makes sure that if you enter a blank string or just spaces, you don't get any matching contacts. Once the search function was fixed, all 10 automated tests passed.
 
 **Testing Contact Management**
 
@@ -80,7 +81,7 @@ I ran the automated tests in Visual Studio Cod on 12 November 2026, using Python
 
 To do this, I used the command python3 -m unites -v.
 
-The application based all nine automated tests. There were no failures or errors in the results.
+The application based all ten automated tests. There were no failures or errors in the results.
 
 Tests executed: 10
 
