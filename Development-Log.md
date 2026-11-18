@@ -88,6 +88,14 @@ An improvement would be to add persistent storage, such as using JSON files or a
 
 Another improvement could include adding more input validation and performance testing using larger datasets.
 
+**Improving Name Search Validation**
+
+While testing, I found that searching for a contact with a blank name or just spaces would bring up every contact in the database instead of none. To fix this, Changed the find_by_name() method in contacts_app.py so now it gives back an empty list if the search input is empty.
+
+I wrote a new automated test, test_empty_name_search, in test_contacts.py. This test checks both empty strings and searches made up only of spaces. During this process. I ran into an indentation error, but I fixed it before running the test again. 
+
+Once I sorted that out, all 10 automated tests passed. I updated both Python files on GitHub to show what I had improved.
+
 **Conclusion**
 
 The Contacts Management Application shows how dictionaries, linear search, and Merge Sort can be combined in a Python program.
